@@ -4,14 +4,14 @@
 
 The attribute works out of the box, but you can customize:
 
-- **`ICacheKeyFactory`** — Service to generate cache keys  
-- **`ICachingBackend`** — Methods to get and set values in the cache
+- [**`ICacheKeyFactory`**](#ICacheKeyFactory) — Service to generate cache keys  
+- [**`ICachingBackend`**](#ICachingBackend) — Methods to get and set values in the cache
 
-For more information on how to configure these for use by the aspect please refer to the [IServiceResolver docs]()
+For more information on how to configure these for use by the aspect please refer to the [IServiceResolver docs](https://github.com/kalebakeits/AspectLib/wiki/Service-Resolution)
 
 ## 🔧 Caching Options
 
-### `CachingBackendEntryOptions` Properties
+Options that can be passed to the **📦 `CachingBackendEntryOptions`**
 
 | Property                            | Type             | Default  | Description                                                                               |
 |-------------------------------------|------------------|----------|-------------------------------------------------------------------------------------------|
@@ -30,12 +30,12 @@ For more information on how to configure these for use by the aspect please refe
 
 ## 🔑 Key & Backend Interfaces
 
-### `ICacheKeyFactory`
+###### **`ICacheKeyFactory`**
 
 Defines how cache keys are generated. The default implementation uses method name and arguments.  
 Implement a custom version if your method's result depends on instance properties or external context.
 
-### `ICachingBackend`
+###### **`ICachingBackend`**
 
 Defines how to interact with the cache store. The default implementation uses an in-memory cache.
 
