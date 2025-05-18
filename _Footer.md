@@ -1,0 +1,1 @@
+**AspectLib** © 2025 • [MIT License](https://raw.githubusercontent.com/kalebakeits/AspectLib/refs/heads/main/LICENSE) • [Issue Tracker](https://github.com/kalebakeits/AspectLib/issues)
