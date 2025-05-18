@@ -1,5 +1,3 @@
-# Usage
-
 ## ⚙️ Configuration
 
 The attribute works out of the box, but you can customize:
